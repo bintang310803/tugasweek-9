@@ -17,8 +17,6 @@ public abstract class KendaraanListrik implements KonsumsiEnergi {
 
     public abstract double hitungWaktuPengisian();
 
-    public abstract void tampilkanInfo();
-
     @Override
     public double hitungEnergiDibutuhkan() {
         return kapasitasBaterai - dayaSaatIni;
